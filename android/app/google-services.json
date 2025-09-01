@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "103160281899",
+    "project_id": "clientmeetingapp",
+    "storage_bucket": "clientmeetingapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:103160281899:android:794f19d62b7d0696e6e36e",
+        "android_client_info": {
+          "package_name": "com.example.meeting"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDovWtkp72_A_Y7O9mEo1JcywNs_0bdZB4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:103160281899:android:2e222044eca074dde6e36e",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDovWtkp72_A_Y7O9mEo1JcywNs_0bdZB4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
